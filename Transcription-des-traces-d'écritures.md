@@ -4,8 +4,10 @@ Le guide (encore en cours de modif) est dispo. et éditable sur sharedoc :
 Pour ResolCo, un framapad est également disponible pour noter toutes les questions et décisions qui ont été prises au fur et à mesure des transcriptions ResolCo.
 Au final, les éléments du framapad devront être intégrés dans le guide, dans le document lui même ou en annexe.
 
-Ci-dessous une sauvegarde du FramaPad au 15 avril 2020 : 
-Contexte 
+Ci-dessous une sauvegarde du FramaPad au 15 avril 2020 ([lien vers le framapad pour la transcription](https://semestriel.framapad.org/p/eCalm)): 
+Des sauvegardes régulières sont déposés sur MyCore dans le dossier Trnascription
+
+# Contexte 
 
 Ce travail de transcription s'inscrit dans le projet ANR (Agence Nationale de la Recherche) é:Calm ( http://e-calm.huma-num.fr/ ) Celui-ci concerne plus particulièrement la partie du projet visant à structurer et mettre à disposition de la communauté scientifique un vaste corpus d’écrits d’élèves et d’étudiants permettant des analyses quantitatives et des traitements automatiques.
 Nous disposons pour l'instant de copies d'élèves scannées. Afin de transformer ces copies en une ressource exploitable par la communauté scientifique, en y appliquant notamment des méthodes de  linguistique de corpus et de TAL, il est nécessaire de passer par une étape de transcription de ces scans de copies. 
