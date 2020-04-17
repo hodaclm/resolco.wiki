@@ -1,13 +1,14 @@
 Liste des TODO : 
 à mettre à jour en fonction des stages réalisés par Alexis et Laura
 * [[Journal de bord d'Alexis]]
-* [[Journal de Laura]]
+* [[Journal de bord de Laura]]
+* [[Journal de bord de Roxane]]
 
 Transcrire les nouvelles copies : pour toutes le nouvelles copies transcrites il faudra appliquer la chaîne de traitement. 
 
 - Scanner et dissocier les nouvelles copies de M2 (Bras). 
 - Transcrire ces nouvelles copies et vérifiers les transcriptions 
-- Normaliser les copies et vérifiers les normalisations 
+- Normaliser les copies et vérifier les normalisations 
 
 ==============================================================================
 
