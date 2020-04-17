@@ -1,9 +1,12 @@
 # Document pour la gestion de la ressource ResolCo, corpus de manuscrits d'élèves annotés au niveau discursif
+
 site de la ressource : [http://redac.univ-tlse2.fr/corpus/resolco.html](http://redac.univ-tlse2.fr/corpus/resolco.html)
-lieu de dépôt : 
-MyCore : 
-SCOUT : 
-sharedoc :
+
+lieux de dépôt : 
+* [Données sur le SCOUT]()
+* [Données sur MyCore](https://mycore.core-cloud.net/index.php/s/Zld1ro9IZRfseAC)
+* [Données sur sharedocs (projet global E:Calm)](https://sharedocs.huma-num.fr/wl/?id=IMp92Uu3I5qQH0sQa4OBCCSZOI3xnLPH)
+[[todo list laissée par Silvia Federzoni en octobre 2019]]
 ## Collecte
 ### Procédure
 ### Lieux et contextes de recueil
