@@ -1,24 +1,8 @@
-####################################################################                                                                LIENS                                                                         #
-#                                                                                                                                                 #
-#   - Framapad ecalm : https://semestriel.framapad.org/p/eCalm                                                     #
-#   - Framapad normalisation : https://annuel.framapad.org/p/etiquetage-ortho-resolco                     #
-#   - Scans : https://sharedocs.huma-num.fr/wl/?id=5e43pnesogZfdiUhbZmqc3neYiujEdAK                 #
-#   - Transcriptions : https://sharedocs.huma-num.fr/wl/?id=W2xcRbi1jpl1UqRlRoLhgVUgjj4Fyjh9       #
-#   - Métadonnées : https://sharedocs.huma-num.fr/wl/?id=sH0l80nXcijjL6wjnjo5N4Hb28Qq7hi2        #
-#   - Tableau récap établissement : https://scout.univ-toulouse.fr/sw?type=onlyoffice&state=14&   d=34969462&doc=34969464_57f4fcf9920623c1d2a133be4fe90e34                                                   #
-#   - Site avec copies : http://redac.univ-tlse2.fr/corpus/resolco/copies/html/                                    #     
-#                                                                                                                                                #
-##################################################################
-
-- Framapad normalisation : https://annuel.framapad.org/p/etiquetage-ortho-resolco
-
-- Scans : https://sharedocs.huma-num.fr/wl/?id=5e43pnesogZfdiUhbZmqc3neYiujEdAK
-
- - Transcriptions : https://sharedocs.huma-num.fr/wl/?id=W2xcRbi1jpl1UqRlRoLhgVUgjj4Fyjh9
-
-- Métadonnées : https://sharedocs.huma-num.fr/wl/?id=sH0l80nXcijjL6wjnjo5N4Hb28Qq7hi2
-- Tableau récap établissement : https://scout.univ-toulouse.fr/sw?type=onlyoffice&state=14&d=34969462&doc=34969464_57f4fcf9920623c1d2a133be4fe90e34
-
+* [Framapad ecalm](https://semestriel.framapad.org/p/eCalm)
+* [Framapad normalisation](https://annuel.framapad.org/p/etiquetage-ortho-resolco)
+* [Scans] (https://sharedocs.huma-num.fr/wl/?id=5e43pnesogZfdiUhbZmqc3neYiujEdAK)
+* [Transcriptions] (https://sharedocs.huma-num.fr/wl/?id=W2xcRbi1jpl1UqRlRoLhgVUgjj4Fyjh9)
+* [Métadonnées] (https://sharedocs.huma-num.fr/wl/?id=sH0l80nXcijjL6wjnjo5N4Hb28Qq7hi2)
 
 vérifier les méta-données en vous basant sur les autorisations et autres informations fournies dans les divers documents scannés : 
 https://sharedocs.huma-num.fr/wl/?id=sH0l80nXcijjL6wjnjo5N4Hb28Qq7hi2
