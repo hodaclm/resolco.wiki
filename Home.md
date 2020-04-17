@@ -11,21 +11,17 @@ lieux de dépôt :
 ### Procédure
 ### Lieux et contextes de recueil
 ## Transcription
-### Guide de transcription
-* guide sur sharedocs 
-* canevas tei.xml
+1. [[Anonymisation et nommage des scans]]
+2. [[Encodage des méta-données]]
+3. [[Transcription des traces d'écritures]]
 Toutes les copies actuellement collectées ont été transcrites, vérifiées et revérifiées.
 Elles sont sur le SCOUT mais il manque encore pour certaines des méta-données. Certaines montraient également des problèmes lors de la conversion vers Glozz. 
-### Gestion des méta-données
-### Vérification de la transcription
-* [[procédure]]
-* [[erreurs fréquentes]]
+4. [[Vérification de la transcription]]
 ## Normalisation orthographique
-1. Générer les fichiers Glozz (script python sur MyCore)
-2. Lire le guide et le Framapad
-3. Lire la [[procédure]]
-4. Normaliser
-5. Générer les fichiers Glozz normalisés (script python sur MyCore)
-6. Vérifier la normalisation
+1. Génération les fichiers Glozz (script python sur MyCore)
+2. Lecture du guide de normalisation et du Framapad
+4. [[Normalisation de l'orthorgaphe]]
+5. Génération les fichiers Glozz normalisés (script python sur MyCore)
+6. [[Vérification de la normalisation]]
 ## Parsing des copies normalisées
 ## Annotation de la coréférence
