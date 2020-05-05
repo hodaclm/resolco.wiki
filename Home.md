@@ -23,5 +23,5 @@ Elles sont sur le SCOUT mais il manque encore pour certaines des méta-données.
 4. [[Normalisation de l'orthorgaphe]]
 5. Génération les fichiers Glozz normalisés (script python sur MyCore)
 6. [[Vérification de la normalisation]]
-7. [[Parsing des copies normalisées]]
-8. [[Annotation de la co-référence]]
+## [[Parsing des copies normalisées]]
+## [[Annotation de la co-référence]]
