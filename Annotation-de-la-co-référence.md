@@ -1,0 +1,3 @@
+# Doutes Silvia : 
+**1. CO-3e-2018-FSBJC6-D1-R9-V1 :**  Est-ce que les pronoms 'on' et 'nous' sont à considérer comme des maillons avec la valeur 'groupe' ? Dans cette copie le référent de la chaîne "il". L'élève présente les pesonnage et mention 'on' et 'nous' à plusieurs reprises, on pourrait penser que ces pronoms incluent aussi le référent de 'il' mais je ne suis pas du toute sure. 
+Ce que j'ai fait c'est de les annoter mais en indiquant l'incertitude sur le rattachement (il n'y a pas d'incertitude pour la 'détection').  
