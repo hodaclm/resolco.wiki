@@ -1,3 +1,7 @@
 ### Doutes Silvia : 
 **1. CO-3e-2018-FSBJC6-D1-R9-V1 :**  Est-ce que les pronoms 'on' et 'nous' sont à considérer comme des maillons avec la valeur 'groupe' ? Dans cette copie le référent de la chaîne "il". L'élève présente les pesonnages et utilse ensuite 'on' et 'nous' à plusieurs reprises, on pourrait penser que ces pronoms incluent aussi le référent de 'il' mais je ne suis pas sure. 
 Ce que j'ai fait c'est de les annoter mais en indiquant l'incertitude sur le rattachement (il n'y a pas d'incertitude pour la 'détection').  
+
+**2. CO-3e-2018-VTAC305-D1-R7-V1 :** Prenant la phrase 'Une bande d'adolescents composée de 2 filles et 2 garçons', quand un référent de la phrase consigne appartient à ce groupe, on l'annote en tant que mention de la chaîne avec une valeur 'groupe', non ? 
+Si le référent, comme dans cette copie, est le 'il' de la phrase consigne, comment on délimite ? 
+[Une bande d'adolescents composée de 2 filles et [2 garçons]] ?  Moi pour l'instant j'ai fait comme ça, en indiquant une incertitude sur la délimitation. Même chose pour '4 membres de la petite troupe'. Mais peut être qu'il faut pas annoter 'Une bande d'adolescents' et 'la petite troupe' ? ça serait un autre référent, mais je ne sais pas comment les considérer étant donné qu'on annote les groupes.   
