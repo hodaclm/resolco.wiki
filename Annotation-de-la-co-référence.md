@@ -8,4 +8,7 @@ Si le référent, comme dans cette copie, est le 'il' de la phrase consigne, com
 
 
 **3. CO-3e-2018-VTAC305-D1-R13-V1 :** Quand les mentions 'groupe' du référent 'il/elle' correspondent aux mentions qui forment la chaîne 'les enfants', on les annote comment ? 
-Ce que j'ai fait est de créer deux unités différentes pour une même mentions : une correspond aux enfants et l'autre correspond à 'il/elle' avec la valeur groupe. J'ai quand même indiqué l'incertitude sur le rattachement
+Ce que j'ai fait est de créer deux unités différentes pour une même mentions : une correspond aux enfants et l'autre correspond à 'il/elle' avec la valeur groupe. J'ai quand même indiqué l'incertitude sur le rattachement. 
+
+Sur la même copie : la chaînes 'les enfants' peut avoir des mentions 'groupe' ? Par exemple, la famille qui est composée des parents et des enfants, les mentions de la famille comme 'ils', comprennent aussi 'les enfants' ? 
+Ce que j'ai fait est de les annoter avec une incertitude sur le rattachement. 
