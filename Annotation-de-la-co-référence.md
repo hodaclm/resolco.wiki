@@ -16,4 +16,4 @@ Ce que j'ai fait est de créer deux unités différentes pour une même mentions
 Sur la même copie : la chaînes 'les enfants' peut avoir des mentions 'groupe' ? Par exemple, la famille qui est composée des parents et des enfants, les mentions de la famille comme 'ils', comprennent aussi 'les enfants' ? 
 Ce que j'ai fait est de les annoter avec une incertitude sur le rattachement. 
 
-Comment traiter les cas comme 'il attrappe son frère et sa soeur' ? est-ce-qu'on annote 'son frère et sa soeur' commet en faisant partie de la chaîne 'les enfants' ? pour l'instant je ne l'ai pas annoté. 
+Comment traiter les cas comme 'il attrappe son frère et sa soeur' ? est-ce-qu'on annote 'son frère et sa soeur' comme faisant partie de la chaîne 'les enfants' ? pour l'instant je ne l'ai pas annoté. 
