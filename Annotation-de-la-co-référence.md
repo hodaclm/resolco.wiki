@@ -5,3 +5,7 @@ Ce que j'ai fait c'est de les annoter mais en indiquant l'incertitude sur le rat
 **2. CO-3e-2018-VTAC305-D1-R7-V1 :** Prenant la phrase 'Une bande d'adolescents composée de 2 filles et 2 garçons', quand un référent de la phrase consigne appartient à ce groupe, on l'annote en tant que mention de la chaîne avec une valeur 'groupe', non ? 
 Si le référent, comme dans cette copie, est le 'il' de la phrase consigne, comment on délimite ? 
 [Une bande d'adolescents composée de 2 filles et [2 garçons]] ?  Moi pour l'instant j'ai fait comme ça, en indiquant une incertitude sur la délimitation. Même chose pour '4 membres de la petite troupe'. Mais peut être qu'il faut pas annoter 'Une bande d'adolescents' et 'la petite troupe' ? ça serait un autre référent, mais je ne sais pas comment les considérer étant donné qu'on annote les groupes.   
+
+
+**3. CO-3e-2018-VTAC305-D1-R13-V1 :** Quand les mentions 'groupe' du référent 'il/elle' correspondent aux mentions qui forment la chaîne 'les enfants', on les annote comment ? 
+Ce que j'ai fait est de créer deux unités différentes pour une même mentions : une correspond aux enfants et l'autre correspond à 'il/elle' avec la valeur groupe. J'ai quand même indiqué l'incertitude sur le rattachement
