@@ -1,5 +1,5 @@
 ### Problème maillons candidats
-Dans le dernier paragraphe de la copie CO-3e-2016-VTAC305-D1-R24-V1, j'ai un problème pour les maillons cadidats. Il doit y avoir un problème avec les ofsets parce que les unités per-annotées ne correspondent pas du tout ou correspondent partiellement à la partie du texte qui devrait être annotée 
+Dans le dernier paragraphe de la copie **CO-3e-2016-VTAC305-D1-R24-V1**, j'ai un problème pour les maillons cadidats. Il doit y avoir un problème avec les ofsets parce que les unités per-annotées ne correspondent pas du tout ou correspondent partiellement à la partie du texte qui devrait être annotée 
 
 ### Doutes Silvia : 
 **1. CO-3e-2018-FSBJC6-D1-R9-V1 :**  Est-ce que les pronoms 'on' et 'nous' sont à considérer comme des maillons avec la valeur 'groupe' ? Dans cette copie le référent de la chaîne "il". L'élève présente les pesonnages et utilse ensuite 'on' et 'nous' à plusieurs reprises, on pourrait penser que ces pronoms incluent aussi le référent de 'il' mais je ne suis pas sure. 
