@@ -23,8 +23,8 @@ Comment traiter les cas comme 'il attrappe son frère et sa soeur' ? est-ce-qu'o
 
 **4. Pour les erreurs de ponctuation, ne traiter que :**
 
-    * si un mot suit un point et n'a pas de majuscule, annoter le mot et corriger avec la majuscule  :
-    * Exemple : 
+    * si un mot suit un point et n'a pas de majuscule, annoter le mot et corriger avec la majuscule  : 
+* Exemple : 
     - "Elle habitait dans cette maison depuis longtemps. un jour" = "un" sera étiqueté et l'annotateur indiquera comme correction "Un"
  
   * **si un mot avec majuscule n'est pas précédé d'un point, annoter le segment couvrant les deux mots entre lesquels il devrait y avoir un point et corriger en recopiant les mots et en insérant un point**   
