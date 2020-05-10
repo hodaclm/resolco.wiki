@@ -35,5 +35,7 @@ Dans la phrase que je signale, on devrait donc avoir  'Sauf une. Personne ne con
 De même pour : 'L'homme bougeua Il se retourna en entendant ce grand bruit". 
 
 Pour ce qui concerne la chaîne de 'elle' et de 'il' je ne sais pas comment les traiter dans cette copie. Le 'elle' devient en effet 'l'ombre d'un homme'. De plus je ne sais pas comment interpréter le 'il' de la phrase consigne. Je n'arrive pas à trancher entre le fait qu'il s'agisse de l'homme ou de l'enfant (Stiles). Je pense plutôt qu'il s'aggise de l'homme.  
-Ce que j'ai fait est de rattacher  le "il" de la phrase consigne à 'l'ombre de l'homme', mais je me pose la question du fait que c'est le même référent du 'elle', 'la voisine' que l'enfant ne connaît pas devient 'l'ombre de l'homme' et l'âme qui se nourrissait de la peur et du noir'. Est-ce que l'on les reliarait en exploitant les 'relations' ou on l'attribue à la chaîne 'elle' ou 'il' ? Ou bien qu'il s'agit de deux référent différents ? 
+Ce que j'ai fait est de rattacher  le "il" de la phrase consigne à 'l'ombre de l'homme' et j'ai considéré les unités de 'elle' et de 'il' séparemment, avec incertitude sur le rattachement pour les mentions de 'il'. Puisque je me pose la question du fait que c'est le même référent du 'elle' ('la voisine' que l'enfant ne connaît pas devient 'l'ombre de l'homme' et l'âme qui se nourrissait de la peur et du noir') j'ai relié les unités de 'il' et de 'elle' avec la relation.
+
+ Est-ce que l'on les reliarait en exploitant les 'relations' ou on l'attribue à la chaîne 'elle' ou 'il' ? Ou bien il s'agit de deux référent différents ? 
 
