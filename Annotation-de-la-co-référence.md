@@ -19,5 +19,6 @@ Ce que j'ai fait est de les annoter avec une incertitude sur le rattachement.
 Comment traiter les cas comme 'il attrappe son frère et sa soeur' ? est-ce-qu'on annote 'son frère et sa soeur' comme faisant partie de la chaîne 'les enfants' ? pour l'instant je ne l'ai pas annoté. 
 
 
-**3. CO-3e-2018-VTAC305-D1-R13-V1 :** Quand les mentions 'groupe' du référent 'il/elle' correspondent aux mentions qui forment la chaîne 'les enfants', on les annote comment ? 
-Ce que j'ai fait est de créer deux unités différentes pour une même mentions : une correspond aux enfants et l'autre correspond à 'il/elle' avec la valeur groupe. J'ai quand même indiqué l'incertitude sur le rattachement.
+**4. CO-3e-2016-VTAC305-D1-R24-V1 :** Question pour ce qui concerne la phrase suivante : " Je connaissais tous mes voisins. Sauf une Personne ne connaissait son nom. Elle ne sortait pas." La question se pose pour la délimitation de l'unité 'une'. Je me demande s'il faut annoter une toute seule (et je crois que oui) ou s'il faut considérer 'une Personne' (ce qui me paraît quand même une erreur car en lisant on comprend que "Personne" est un autre référent. Je ne sais pas si vous avez fait des nouveaux choix pour la normalisation, mais je me rappelle que l'on corrigeait la poncutation dans des cas comme celui-ci, je réprend la partie du guide de normalisation : 
+
+
