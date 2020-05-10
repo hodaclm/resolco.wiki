@@ -33,3 +33,7 @@ Comment traiter les cas comme 'il attrappe son frère et sa soeur' ? est-ce-qu'o
 
 Dans la phrase que je signale, on devrait donc avoir  'Sauf une. Personne ne connaissait son nom'. 
 De même pour : 'L'homme bougeua Il se retourna en entendant ce grand bruit". 
+
+Pour ce qui concerne la chaîne de 'elle' et de 'il' je ne sais pas comment les traiter dans cette copie. Le 'elle' devient en effet 'l'ombre d'un homme'. De plus je ne sais pas comment interpréter le 'il' de la phrase consigne. Je n'arrive pas à trancher entre le fait qu'il s'agisse de l'homme ou de l'enfant (Stiles). Je pense plutôt qu'il s'aggise de l'homme.  
+Ce que j'ai fait est de rattacher  le "il" de la phrase consigne à 'l'ombre de l'homme', mais je me pose la question du fait que c'est le même référent du 'elle', 'la voisine' que l'enfant ne connaît pas devient 'l'ombre de l'homme' et l'âme qui se nourrissait de la peur et du noir'. 
+
