@@ -41,3 +41,4 @@ Ce que j'ai fait est de rattacher  le "il" de la phrase consigne à 'l'ombre de 
 
 Si le 'il' de la phrase consigne est à considérer comme référent à l'enfant (Stiles), j'aurais alors relié l'ombre de l'homme et toutes ses reprises à l'unité 'elle'. 
 
+**5. CO-3e-2018-VTAC305-D1-R1-V1 :** Quand 'les enfants' sont repris au singulier, est-ce que on les annote ou pas ? Dans cette copie par exemple 'les enfants' devient Viltor et Franck. Je ne les ai pas annotés lorsque la reprise concerne l'un ou l'autre. 
