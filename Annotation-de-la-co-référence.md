@@ -32,3 +32,4 @@ Comment traiter les cas comme 'il attrappe son frère et sa soeur' ? est-ce-qu'o
    - "Elle habitait dans cette maison depuis longtemps Un jour" = **"longtemps Un"** seront étiquetés et l'annotateur indiquera comme correction **"longtemps. Un"**
 
 Dans la phrase que je signale, on devrait donc avoir  'Sauf une. Personne ne connaissait son nom'. 
+De même pour : 'L'homme bougeua Il se retourna en entendant ce grand bruit". 
