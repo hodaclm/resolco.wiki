@@ -22,10 +22,6 @@ Comment traiter les cas comme 'il attrappe son frère et sa soeur' ? est-ce-qu'o
 **4. CO-3e-2016-VTAC305-D1-R24-V1 :** Question pour ce qui concerne la phrase suivante : " Je connaissais tous mes voisins. Sauf une Personne ne connaissait son nom. Elle ne sortait pas." La question se pose pour la délimitation de l'unité 'une'. Je me demande s'il faut annoter une toute seule (et je crois que oui) ou s'il faut considérer 'une Personne' (ce qui me paraît quand même une erreur car en lisant on comprend que "Personne" est un autre référent. Je ne sais pas si vous avez fait des nouveaux choix pour la normalisation, mais je me rappelle que l'on corrigeait la poncutation dans des cas comme celui-ci, je réprend la partie du guide de normalisation : 
 
 **4. Pour les erreurs de ponctuation, ne traiter que :**
-
-    * si un mot suit un point et n'a pas de majuscule, annoter le mot et corriger avec la majuscule  : 
-* Exemple : 
-    - "Elle habitait dans cette maison depuis longtemps. un jour" = "un" sera étiqueté et l'annotateur indiquera comme correction "Un"
  
   * **si un mot avec majuscule n'est pas précédé d'un point, annoter le segment couvrant les deux mots entre lesquels il devrait y avoir un point et corriger en recopiant les mots et en insérant un point**   
 * Exemple : 
