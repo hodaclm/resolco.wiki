@@ -2,7 +2,7 @@
 * Relire le guide et insérer des commentaires aux endroits pas clairs ou qui mériteraient plus d'explications, d'exemples
 * Ajouter des exemples
 * Coacher Lucas pour l'annotation Lucas Aubertin <lucas.aubertin@etu.univ-tlse2.fr>
-* Accord interannotateurs (contacter Luca Pallanti LUCA PALLANTI <luca.pallanti@univ-grenoble-alpes.fr>) 
+* Accord interannotateurs (contacter Luca Pallanti LUCA PALLANTI <luca.pallanti@univ-grenoble-alpes.fr>). Si gamma pas adapté, voir également la procédure ANNODIS (Colléter M., Fabre C., Ho-Dac L.-M., Péry-Woodley M.-P., Rebeyrolle J. & Tanguy L. (2012). La ressource ANNODIS multi-échelle : guide d'annotation et bonus, Carnets de grammaires 20, CLLE-ERSS. [  ] )
 * Adjudication
 * Lancer l'annotation de nouvelles copies et proposer que si incertitude, alors indiquer que la copie doit être multi-annotée
 * Indiquer à Yoann la procédure pour générer les copies prémarquées
