@@ -1,3 +1,12 @@
+### Todos
+* Relire le guide et insérer des commentaires aux endroits pas clairs ou qui mériteraient plus d'explications, d'exemples
+* Ajouter des exemples
+* Coacher Lucas pour l'annotation
+* Accord interannotateurs
+* Adjudication
+* Lancer l'annotation de nouvelles copies et proposer que si incertitude, alors indiquer que la copie doit être multi-annotée
+* Indiquer à Yoann la procédure pour générer les copies prémarquées
+
 ### Problème maillons candidats
 Dans le dernier paragraphe de la copie **CO-3e-2016-VTAC305-D1-R24-V1**, j'ai un problème pour les maillons cadidats. Il doit y avoir un problème avec les ofsets parce que les unités per-annotées ne correspondent pas du tout ou correspondent partiellement à la partie du texte qui devrait être annotée 
 
