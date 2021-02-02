@@ -1,8 +1,8 @@
 ### Todos
 * Relire le guide et insérer des commentaires aux endroits pas clairs ou qui mériteraient plus d'explications, d'exemples
 * Ajouter des exemples
-* Coacher Lucas pour l'annotation
-* Accord interannotateurs
+* Coacher Lucas pour l'annotation Lucas Aubertin <lucas.aubertin@etu.univ-tlse2.fr>
+* Accord interannotateurs (contacter Luca Pallanti LUCA PALLANTI <luca.pallanti@univ-grenoble-alpes.fr>) 
 * Adjudication
 * Lancer l'annotation de nouvelles copies et proposer que si incertitude, alors indiquer que la copie doit être multi-annotée
 * Indiquer à Yoann la procédure pour générer les copies prémarquées
