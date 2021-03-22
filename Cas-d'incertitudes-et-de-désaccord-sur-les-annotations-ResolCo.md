@@ -28,7 +28,7 @@ Ces cas sont rassemblés ici. (en cours d'édition)
 
 ![](https://github.com/hodaclm/resolco/blob/master/images/img_cas_incertitudes/attribut_sujet/M2R12_lucas.png)
 
-**Décision après réunion** : en linguistique les syntagmes nominaux (comme "des chevaliers" ou "une sorcière") avec fonction d'attribut du sujet ne sont pas considérées comme des maillons de continuités référentielles. Néanmoins ce sont des indices intéressants sur la façon dont les élèves développent leurs personnages (les référents de la consigne) et dans le cadre de notre projet nous les annoterons au même titre que les appositions.
+**Décision après réunion** : en linguistique les syntagmes nominaux (comme "des chevaliers" ou "une sorcière") avec fonction d'attribut du sujet ne sont pas considérées comme des phénomènes de coréférence. Néanmoins ils font partie de la continuité référentielle et ce sont des indices intéressants sur la façon dont les élèves développent les référents de la consigne. Nous les annoterons au même titre que des coréférences dans le cadre ne notre projet.
 
 ## Maillons groupes ambigus
 
