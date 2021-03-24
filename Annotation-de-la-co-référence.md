@@ -1,3 +1,7 @@
+### Pages liées : 
+[[Cas d'incertitudes et de désaccord dans le corpus ResolCo]]
+[[Cas d'incertitudes et de désaccord dans le corpus Scoledit]]
+
 ### Todos
 * Relire le guide et insérer des commentaires aux endroits pas clairs ou qui mériteraient plus d'explications, d'exemples
 * Ajouter des exemples
