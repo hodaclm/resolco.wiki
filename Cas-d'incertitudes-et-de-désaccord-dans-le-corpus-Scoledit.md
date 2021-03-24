@@ -1,0 +1,1 @@
+Déposer ici les captures d'écran Glozz des copies posant des questions ou des problèmes avec l'identifiant et un commentaire si possible.
