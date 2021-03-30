@@ -104,9 +104,16 @@ Comment rattacher et délimiter ces expressions ? Doit-on rattacher seulement le
 ![](https://github.com/hodaclm/resolco/blob/master/images/img_cas_incertitudes/6ER8_silvia_cas4.png)
 
 
-**CO-4e-2018-LSPJJRC-D1-R7-V1** Ici l'incertitude est sur le rattachement de "Ils" à la famille (CR_ELLE).
+**CO-4e-2018-LSPJJRC-D1-R7** Ici l'incertitude est sur le rattachement de "Ils" à la famille (CR_ELLE).
 
 ![](https://github.com/hodaclm/resolco/blob/master/images/img_cas_incertitudes/4e-2018-LSPJJRC-R7_elle_collectif.png)
+
+**CO-4e-2018-LSPJJRD-R16** Ici les incertitudes sont : 
+- sur le rattachement de "Personne" à la CR_IL
+- sur le rattachement de "moi, moi, moi"
+- sur la délimitation du maillon de la phrase : "l'un d'entre nous posa la question".
+
+![](https://github.com/hodaclm/resolco/blob/master/images/img_cas_incertitudes/4e-2018-LSPJJRD-R16.png)
 
 
 
