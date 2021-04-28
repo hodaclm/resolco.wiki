@@ -13,6 +13,13 @@
 * mettre scripts prémarquage sur le Scout
 * mettre versions .aa, .ac et .tal sur sharedocs
 * mettre script analyse sur le Scout
+* annotation du respect de la consigne
+* copies V2
+* copies UCL
+* doc complet (concaténation des guides)
+* demande à Claire de textes Ecriscol à annoter
+* stagiaires L3
+* stage Lucas
 
 ### Problème maillons candidats
 Dans le dernier paragraphe de la copie **CO-3e-2016-VTAC305-D1-R24-V1**, j'ai un problème pour les maillons cadidats. Il doit y avoir un problème avec les ofsets parce que les unités per-annotées ne correspondent pas du tout ou correspondent partiellement à la partie du texte qui devrait être annotée 
