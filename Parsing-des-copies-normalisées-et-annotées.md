@@ -7,7 +7,7 @@ On obtient en sortie un fichier CSV avec pour chaque token d'une copie :
 * sa catégorie grammaticale
 * sa fonction syntaxique
 * sa position dans le texte (offsets)
-* son annotation 
+* son annotation de la continuité référentielle
 
 
 Voir script ici : https://github.com/hodaclm/resolco/blob/master/scripts/stanza_parser.ipynb* 
