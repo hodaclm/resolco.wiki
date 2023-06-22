@@ -1,5 +1,10 @@
-Bonjour, 
+Observations récentes : 
+V2 sans scan associé
+Ajouter Scoledit et Ecriscol annoté
+> L3 mineure PE (annoter ecriscol) ?
 
+
+Mail de Lucas : 
 Après avoir parcouru l'archive actuellement téléchargeable du corpus RésolCo à l'adresse [http://redac.univ-tlse2.fr/corpus/resolco/telechargement.html] dans sa version "Continuité Référentielle", je me suis aperçu des problèmes suivants :
 
 1. Dans tous les dossiers "annotations_gold" de toutes les classes de tous les niveaux scolaires, les fichiers d'annotation ne possèdent pas d'extension (normalement en .aa)
